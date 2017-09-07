@@ -11,7 +11,7 @@ Currently we have five graph sources from the MMT system.
 ## Embedding Details
 TGView uses an URL which is constructed dynamically in JS to get data depending on graph type and graph data. In detail the construction looks like the following:
 
-´´´javascript
+```javascript
 function createNewGraph(type,graphdata) 
 {
   var mmtUrl = (typeof MMT_base_url=="undefined") ? ((window.location.protocol=='file:') ? "/" : "/mh/mmt/") : MMT_base_url;
@@ -19,7 +19,7 @@ function createNewGraph(type,graphdata)
 	mmtUrl="/";
   var finalDataURL=mmtUrl+":jgraph/json?key=" + type + "&uri=" + graphdata;
 }
-´´´
+```
 
 MMT_base_url is passed in by another Javascript, if needed. The code looks more complicated that it truely is. It just handles different execution-ways on different ways:
 
@@ -29,9 +29,9 @@ MMT_base_url is passed in by another Javascript, if needed. The code looks more 
 
 In general you can safely ignore the localhost and file case and only focus on the default way. An example URL generated for loading graph data looks like this:
 
-´´´
+```
 https://mathhub.info/mh/mmt/graphs/tgview.html?type=archivegraph&graphdata=Teaching/KRMT
-´´´
+```
 
 Whereas
 - type=archivegraph is the type of graph to view (MMT-based Graph Sources above for all possible graph types)
