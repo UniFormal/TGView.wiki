@@ -7,6 +7,16 @@ We value your feedback, please consult the [GitHub issues](issues/) for planned 
 ## Documentation (Conceptual)
 There is a [paper](https://kwarc.info/kohlhase/submit/mathui17-tgview.pdf) that describes the system. 
 
+## User Manual and Help Pages
+
+* [[User Manual]]
+* [[Help Pages]]
+
 ## Technical Documenation
 
+TGView is a JavaScript library that visualizes and manages interaction with graph
+structures given as JSON objects. 
+
+* [[Enbedding TGView]]
 * [[Graph Format|Graph-JSON]]
+* [[Graph Sources]]
