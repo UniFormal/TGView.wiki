@@ -5,7 +5,7 @@ The TGView System is a browser-based theory graph viewer developed at the [KWARC
 We value your feedback, please consult the [GitHub issues](../issues/) for planned extensions and feel free to [open  a new issue](../issues/new) if you have comments. 
 
 ## Documentation (Conceptual)
-There is a [paper](https://kwarc.info/kohlhase/submit/mathui17-tgview.pdf) that describes the system. 
+There is a [paper at MathUI 2017](https://kwarc.info/kohlhase/submit/mathui17-tgview.pdf) that describes the system. 
 
 ## User Manual and Help Pages
 
