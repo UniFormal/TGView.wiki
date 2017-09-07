@@ -35,5 +35,5 @@ https://mathhub.info/mh/mmt/graphs/tgview.html?type=archivegraph&graphdata=Teach
 ```
 
 Whereas
-- type=archivegraph is the type of graph to view (see MMT-based Graph Sources above for all possible graph types)
-- graphdata=Teaching/KRMT is the archive to load/use
+- **type=archivegraph** is the type of graph to view (see MMT-based Graph Sources above for all possible graph types)
+- **graphdata=Teaching/KRMT** is the archive to load/use
