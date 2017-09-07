@@ -12,12 +12,13 @@ Currently we have five graph sources from the MMT system.
 TGView uses an URL which is constructed dynamically in JS to get data depending on graph type and graph data. In detail the construction looks like the following:
 
 ```javascript
-function createNewGraph(type,graphdata) 
+function createNewGraphURL(type,graphdata) 
 {
-  var mmtUrl = (typeof MMT_base_url=="undefined") ? ((window.location.protocol=='file:') ? "/" : "/mh/mmt/") : MMT_base_url;
-  if (location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.hostname === "")
-	mmtUrl="/";
-  var finalDataURL=mmtUrl+":jgraph/json?key=" + type + "&uri=" + graphdata;
+    var mmtUrl = (typeof MMT_base_url=="undefined") ? ((window.location.protocol=='file:') ? "/" : "/mh/mmt/") : MMT_base_url;
+    if (location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.hostname === "")
+	  mmtUrl="/";
+    var finalDataURL=mmtUrl+":jgraph/json?key=" + type + "&uri=" + graphdata;
+    return finalDataURL;
 }
 ```
 
