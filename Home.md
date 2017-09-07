@@ -9,4 +9,4 @@ There is a [paper](https://kwarc.info/kohlhase/submit/mathui17-tgview.pdf) that 
 
 ## Technical Documenation
 
-* [[Graph Format]]
+* [[Graph Format|Graph-JSON]]
