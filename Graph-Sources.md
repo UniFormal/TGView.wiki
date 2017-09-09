@@ -24,7 +24,7 @@ function createNewGraphURL(type,graphdata)
 
 MMT_base_url is passed in by another Javascript, if needed. The code looks more complicated than it truely is. It just handles different execution-ways on different ways:
 
-- Opening by File (Drag and Drop the HTML into browser ;For this you may need other permissions/paths to get data from mmt)
+- Opening by File (Drag and Drop the HTML into browser; For this you may need other permissions/paths to get data from mmt)
 - Opening by Localhost (Running MMT local; This requires a few changes regarding paths)
 - Opening by URL (Running MMT on Server; The default case)
 
