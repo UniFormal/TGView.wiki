@@ -15,8 +15,9 @@ There is a [paper at MathUI 2017](https://kwarc.info/kohlhase/papers/mathui17-tg
 ## Technical Documenation
 
 TGView is a JavaScript library that visualizes and manages interaction with graph
-structures given as JSON objects. 
+structures given as JSON objects. There is a [TGView instance](https://mmt.mathhub.info/graphs/tgview.html) continually running at [MathHub.info](http://mathhub.info). 
 
+* [[URI Parameters]]
 * [[Enbedding TGView]]
 * [[Graph Format|Graph-JSON]]
 * [[Graph Sources]]
