@@ -30,6 +30,11 @@ Available Entities (see globalOptions.js for details):
 - theory
 - Entity-Options:
   - shape (circle, square)
+  - color (color of node)
+  - colorBorder (color of border of node)
+  - colorHighlightBorder (color of border when clicked on node)
+  - colorHighlight (color of node when clicked on node)
+  - dashes (dashed border; true/false)
 
 ### ARROW_STYLES
 Available Entities (see globalOptions.js for details):
@@ -102,7 +107,12 @@ var NODE_STYLES =
 {
 	"model":
 	{
-		shape: "square"
+		shape: "circle",
+		color: "#E8E8E8",
+		colorBorder: "#D8D8D8",
+		colorHighlightBorder: "#A8A8A8",
+		colorHighlight: "#D8D8D8",
+		dashes: false
 	},
 	...
 }
