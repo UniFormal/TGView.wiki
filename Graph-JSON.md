@@ -45,6 +45,7 @@ Available Entities (see globalOptions.js for details):
   - dashes (dashed line; true/false)
   - circle (line ends with circle; true/false)
   - directed (line ends with arrow; true/false)
+  - width (thickness of line)
 
 ## Example JSONs
 
