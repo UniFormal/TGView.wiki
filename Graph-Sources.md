@@ -14,10 +14,10 @@ TGView uses an URL which is constructed dynamically in JS to get data depending 
 ```javascript
 function createNewGraphURL(type,graphdata) 
 {
-    var mmtUrl = (typeof MMT_base_url=="undefined") ? ((window.location.protocol=='file:') ? "/" : "/mh/mmt/") : MMT_base_url;
+    var serverUrl= (typeof serverBaseURL=="undefined") ? ((window.location.protocol=='file:') ? "/" : "/mh/mmt/") : serverBaseURL;
     if (location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.hostname === "")
-	  mmtUrl="/";
-    var finalDataURL=mmtUrl+":jgraph/json?key=" + type + "&uri=" + graphdata;
+	  serverUrl="/";
+    var finalDataURL=serverUrl+":jgraph/json?key=" + type + "&graphdata=" + graphdata;
     return finalDataURL;
 }
 ```
