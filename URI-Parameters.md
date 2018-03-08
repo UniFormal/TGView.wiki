@@ -10,3 +10,5 @@ TGView can be given various URL parameters:
   * http://neuralocean.de/graph/theorygraph.php?uri=http://neuralocean.de/graph/test/pvs.json&highlight=identity*,extend
   * "*" can be used anywhere as wildcard
   * "," separates different node names to highlight
+* `viewOnlyMode`: If this parameter is set to true (on default false), the side-menus are not collapse-/showable, but are hidden. Also the buttons to show/hide side menus are hidden and the graph can only be edited by drag and drop and contextmenu-actions. Example usage: 
+  * https://mmt.mathhub.info/graphs/tgview.html?type=archivegraph&graphdata=Teaching/KRMT&viewOnlyMode=true
