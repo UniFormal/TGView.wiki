@@ -8,5 +8,5 @@ TGView can be given various URL parameters:
 * `graphdata`: the graph data, i.e. the respective theory graph to be focused on.  
 * `highlight`: Allows to highlight nodes by name, example usage:
   * http://neuralocean.de/graph/theorygraph.php?uri=http://neuralocean.de/graph/test/pvs.json&highlight=identity*,extend
-  "*" can be used anywhere as wildcard
-  "," separates different node names to highlight
+  * "*" can be used anywhere as wildcard
+  * "," separates different node names to highlight
