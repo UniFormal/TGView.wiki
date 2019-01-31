@@ -17,12 +17,19 @@ Overview over some technical details needed for Backend-Frontened-Communication 
 - mathml (MathML code/script for MPD viewer)
 - id (internal id)
 - label (text shown)
+- previewhtml (html to be shown in node)
+- url (url for showing node)
+- x (x position of node)
+- y (y position of node)
+- childsURL (URL to download child nodes from)
 
 ### Edge in graph
 - from (Node id of from-Node)
 - to (Node id of to-Node)
 - style (any EDGE_STYLE, e.g. "include")
 - clickText (Text shown when edge is clicked)
+- weight (weight of egde)
+- url (url for showing edge)
 
 ### NODE_STYLES
 Available Entities (see globalOptions.js for details):
